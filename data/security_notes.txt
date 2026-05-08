@@ -1,0 +1,3 @@
+SQL Injection is a web attack where attacker injects malicious SQL queries.
+Firewall filters incoming and outgoing packets network traffic.
+Bruteforce attack tries multiple passwords to gain access.
